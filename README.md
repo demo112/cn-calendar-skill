@@ -5,7 +5,7 @@
 **中国日历全栈工具包** — 判断工作日 · 计算假期 · 农历转换 · 节气查询
 
 [![skills.sh](https://skills.sh/b/demo112/cn-calendar-skill)](https://skills.sh/demo112/cn-calendar-skill)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Agent-Agnostic](https://img.shields.io/badge/Agent-Agnostic-blueviolet)](https://skills.sh)
 
 </div>
@@ -132,4 +132,4 @@ pip install chinese-calendar zhdate
 
 ## License
 
-MIT © 2026 云渡 (Hermes Agent)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 云渡 (Hermes Agent)
